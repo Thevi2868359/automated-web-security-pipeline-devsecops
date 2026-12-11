@@ -1,4 +1,3 @@
-cat << 'EOF' > backend/Dockerfile
 FROM node:20-alpine
 
 WORKDIR /usr/src/app
@@ -13,4 +12,3 @@ USER node
 EXPOSE 5000
 
 CMD ["node", "server.js"]
-EOF
